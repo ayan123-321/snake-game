@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulse Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Pulse<span>Studio</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Design, websites, and launch polish</p>
+        <h1>Build a clean web presence in less time.</h1>
+        <p>
+          A simple starter site with a modern layout, responsive cards, and a
+          tiny interactive quote generator.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#contact">Start a project</a>
+          <a class="button secondary" href="#work">See work</a>
+        </div>
+      </div>
+      <aside class="feature-panel" aria-label="Project snapshot">
+        <p>Next Launch</p>
+        <h2>Landing page refresh</h2>
+        <div class="progress">
+          <span style="width: 76%"></span>
+        </div>
+        <strong>76% ready</strong>
+      </aside>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Services</p>
+        <h2>Everything you need for a sharp first impression.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Web Design</h3>
+          <p>Clean pages that guide people quickly from interest to action.</p>
+        </article>
+        <article class="card">
+          <h3>Brand Polish</h3>
+          <p>Color, type, spacing, and copy tuned into one consistent voice.</p>
+        </article>
+        <article class="card">
+          <h3>Launch Support</h3>
+          <p>Fast fixes, responsive checks, and final details before sharing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="quote-section">
+      <div>
+        <p class="eyebrow">Tiny JS Demo</p>
+        <h2 id="quote">Good design makes the next step obvious.</h2>
+      </div>
+      <button id="quoteButton" class="button primary" type="button">New quote</button>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Ready to make something useful?</p>
+    <a href="mailto:hello@example.com">hello@example.com</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
